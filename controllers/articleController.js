@@ -1,5 +1,5 @@
 exports.getAllArticles = (req, res) => {
-    res.send("Get articles route");
+    res.render('articles/index.ejs'); // Рендеримо EJS
 };
 
 exports.createArticle = (req, res) => {
@@ -7,7 +7,7 @@ exports.createArticle = (req, res) => {
 };
 
 exports.getArticleById = (req, res) => {
-    res.send(`Get article by Id route: ${req.params.articleId}`);
+    res.render('articles/detail.ejs', { articleId: req.params.articleId });
 };
 
 exports.updateArticle = (req, res) => {
